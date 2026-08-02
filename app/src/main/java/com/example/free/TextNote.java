@@ -15,8 +15,11 @@ public class TextNote extends Note {
     @Override
     public String getSummary(){
 
-        return "Title : " + getTitle()
-                + "\nDate : " + getCreatedDate()
-                + "\nContent : " + content;
+        return "Title : " + getTitle() + "\nDate : " + getCreatedDate() + "\nContent : " + content;
     }
+
+    public void setTextContent(){
+
+    }
+
 }
